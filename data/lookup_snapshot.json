@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:56:02+0000",
+  "generatedAt": "2026-12-12T03:16:06+0000",
   "rocYear": 115,
   "year": 2026,
   "sourceStats": {
@@ -83275,7 +83275,7 @@
       "noticeFilename": "115-詠業科技開會通知書-中文-3.pdf",
       "noticeUploadedAt": "",
       "noticeEvotePickupPeriodText": "",
-      "noticeCacheStatus": "reparsed-text-cache",
+      "noticeCacheStatus": "miss",
       "noticeSourceLabel": "詠業官網開會通知書",
       "noticeSourceType": "company_pdf",
       "mopsAttempted": true,
