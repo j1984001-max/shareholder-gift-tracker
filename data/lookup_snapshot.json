@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:35:55+0000",
+  "generatedAt": "2026-12-17T06:37:29+0000",
   "rocYear": 115,
   "year": 2026,
   "sourceStats": {
@@ -92956,7 +92956,7 @@
       "noticeFilename": "115股東會開會通知書.pdf",
       "noticeUploadedAt": "",
       "noticeEvotePickupPeriodText": "",
-      "noticeCacheStatus": "miss",
+      "noticeCacheStatus": "reparsed-text-cache",
       "noticeSourceLabel": "致新官網開會通知書",
       "noticeSourceType": "company_pdf",
       "mopsAttempted": true,
