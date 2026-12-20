@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:50:05+0000",
+  "generatedAt": "2026-12-20T19:57:28+0000",
   "rocYear": 115,
   "year": 2026,
   "sourceStats": {
@@ -24796,23 +24796,23 @@
       "fractionalOk": null,
       "evoteStartDate": null,
       "evoteEndDate": null,
-      "evotePickupStartDate": null,
-      "evotePickupEndDate": null,
+      "evotePickupStartDate": "2025-06-20",
+      "evotePickupEndDate": "2025-06-24",
       "evotePickupPlace": "",
-      "evotePickupLocation": "統一",
-      "evotePickupDocuments": "",
-      "evotePickupRule": "領取地點：統一",
+      "evotePickupLocation": "統一證券股務代理部（台北市松山區東興路8號1樓）",
+      "evotePickupDocuments": "【身分證明文件正本】",
+      "evotePickupRule": "領取時間：於114年6月20日至6月24日；領取地點：統一證券股務代理部（台北市松山區東興路8號1樓）；攜帶文件：【身分證明文件正本】",
       "meetingDistributionRule": "",
       "proxyPeriodText": "",
       "agentDistributionPeriodText": "",
-      "noticeSummary": "",
+      "noticeSummary": "領取時間：於114年6月20日至6月24日；領取地點：統一證券股務代理部（台北市松山區東興路8號1樓）；攜帶文件：【身分證明文件正本】",
       "noticeGiftSummary": "",
-      "noticeFilename": "2026_2611_20260604F01.pdf",
-      "noticeUploadedAt": "無",
-      "noticeEvotePickupPeriodText": "",
-      "noticeCacheStatus": "reparsed-refreshed",
-      "noticeSourceLabel": "公開資訊觀測站通知書",
-      "noticeSourceType": "mops",
+      "noticeFilename": "20261104111936z80zp.pdf",
+      "noticeUploadedAt": "",
+      "noticeEvotePickupPeriodText": "於114年6月20日至6月24日",
+      "noticeCacheStatus": "miss",
+      "noticeSourceLabel": "志信官網開會通知書",
+      "noticeSourceType": "company_pdf",
       "mopsAttempted": true,
       "mopsError": "",
       "evotePickupSource": "開會通知書",
@@ -24827,8 +24827,8 @@
           "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&co_id=2611&year=115&mtype=F&"
         },
         {
-          "label": "開會通知書",
-          "url": "https://doc.twse.com.tw/pdf/2026_2611_20260604F01_20260618_071301.pdf"
+          "label": "志信官網開會通知書",
+          "url": "https://www.tsgroup.com.tw/upload/autopage/20261104111936z80zp.pdf"
         }
       ]
     },
