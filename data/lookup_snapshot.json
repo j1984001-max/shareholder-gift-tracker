@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:09:33+0000",
+  "generatedAt": "2026-12-22T20:22:15+0000",
   "rocYear": 115,
   "year": 2026,
   "sourceStats": {
@@ -90681,7 +90681,7 @@
       "noticeFilename": "115_notice.pdf",
       "noticeUploadedAt": "",
       "noticeEvotePickupPeriodText": "",
-      "noticeCacheStatus": "reparsed-text-cache",
+      "noticeCacheStatus": "miss",
       "noticeSourceLabel": "民盛官網開會通知書",
       "noticeSourceType": "company_pdf",
       "mopsAttempted": true,
@@ -92956,7 +92956,7 @@
       "noticeFilename": "115股東會開會通知書.pdf",
       "noticeUploadedAt": "",
       "noticeEvotePickupPeriodText": "",
-      "noticeCacheStatus": "reparsed-text-cache",
+      "noticeCacheStatus": "miss",
       "noticeSourceLabel": "致新官網開會通知書",
       "noticeSourceType": "company_pdf",
       "mopsAttempted": true,
