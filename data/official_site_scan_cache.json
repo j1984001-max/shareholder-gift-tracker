@@ -2323,25 +2323,25 @@
     "code": "1752",
     "companyName": "南光",
     "companyUrl": "http://www.nangkuang.com.tw/",
-    "attemptedAt": "2026-12-25T02:07:02+0000",
-    "attemptedAtEpoch": 1798164422.362452,
+    "attemptedAt": "2027-01-01T17:37:24+0000",
+    "attemptedAtEpoch": 1798825044.0401738,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1760": {
     "code": "1760",
     "companyName": "寶齡富錦",
     "companyUrl": "http://www.pbf.com.tw/",
-    "attemptedAt": "2026-12-25T02:08:01+0000",
-    "attemptedAtEpoch": 1798164481.7166986,
+    "attemptedAt": "2027-01-01T17:37:26+0000",
+    "attemptedAtEpoch": 1798825046.4506652,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1762": {
     "code": "1762",
@@ -2359,61 +2359,61 @@
     "code": "1773",
     "companyName": "勝一",
     "companyUrl": "http://www.shinychem.com.tw/",
-    "attemptedAt": "2026-12-25T02:08:36+0000",
-    "attemptedAtEpoch": 1798164516.4104366,
+    "attemptedAt": "2027-01-01T17:37:28+0000",
+    "attemptedAtEpoch": 1798825048.1245725,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1776": {
     "code": "1776",
     "companyName": "展宇",
     "companyUrl": "https://www.headway.com.tw/",
-    "attemptedAt": "2026-12-25T02:08:50+0000",
-    "attemptedAtEpoch": 1798164530.4287872,
+    "attemptedAt": "2027-01-01T17:37:29+0000",
+    "attemptedAtEpoch": 1798825049.591349,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1777": {
     "code": "1777",
     "companyName": "生泰",
     "companyUrl": "https://www.syn-tech.com.tw/",
-    "attemptedAt": "2026-12-25T02:08:56+0000",
-    "attemptedAtEpoch": 1798164536.350074,
+    "attemptedAt": "2027-01-01T17:37:31+0000",
+    "attemptedAtEpoch": 1798825051.0591366,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1781": {
     "code": "1781",
     "companyName": "合世",
     "companyUrl": "https://www.healthandlife.com.tw/",
-    "attemptedAt": "2026-12-25T02:09:49+0000",
-    "attemptedAtEpoch": 1798164589.2506502,
+    "attemptedAt": "2027-01-01T17:37:33+0000",
+    "attemptedAtEpoch": 1798825053.7131546,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1783": {
     "code": "1783",
     "companyName": "和康生",
     "companyUrl": "https://www.mbi.com.tw/",
-    "attemptedAt": "2026-12-25T02:09:56+0000",
-    "attemptedAtEpoch": 1798164596.6348128,
+    "attemptedAt": "2027-01-01T17:37:39+0000",
+    "attemptedAtEpoch": 1798825059.1343455,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1784": {
     "code": "1784",
@@ -2441,25 +2441,25 @@
     "code": "1786",
     "companyName": "科妍",
     "companyUrl": "https://www.scivision.com.tw/",
-    "attemptedAt": "2026-12-25T02:10:45+0000",
-    "attemptedAtEpoch": 1798164645.411732,
+    "attemptedAt": "2027-01-01T17:37:40+0000",
+    "attemptedAtEpoch": 1798825060.2724974,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1788": {
     "code": "1788",
     "companyName": "杏昌",
     "companyUrl": "https://www.hiclearance.com.tw/",
-    "attemptedAt": "2026-12-25T02:11:01+0000",
-    "attemptedAtEpoch": 1798164661.7201552,
+    "attemptedAt": "2027-01-01T17:38:58+0000",
+    "attemptedAtEpoch": 1798825138.5346856,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "1789": {
     "code": "1789",
@@ -4275,37 +4275,37 @@
     "code": "2412",
     "companyName": "中華電",
     "companyUrl": "https://www.cht.com.tw/",
-    "attemptedAt": "2026-12-25T02:12:05+0000",
-    "attemptedAtEpoch": 1798164725.650516,
+    "attemptedAt": "2027-01-01T17:39:02+0000",
+    "attemptedAtEpoch": 1798825142.4954026,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2413": {
     "code": "2413",
     "companyName": "環科",
     "companyUrl": "http://www.umec.com.tw/",
-    "attemptedAt": "2026-12-25T02:13:43+0000",
-    "attemptedAtEpoch": 1798164823.5274813,
-    "candidateCount": 4,
+    "attemptedAt": "2027-01-01T17:39:04+0000",
+    "attemptedAtEpoch": 1798825144.4499934,
+    "candidateCount": 0,
     "foundUseful": false,
-    "error": "",
-    "errorType": "no_useful_candidate",
-    "fetchEngine": "urllib"
+    "error": "no likely official notice PDF found",
+    "errorType": "no_candidate",
+    "fetchEngine": "scrapling"
   },
   "2414": {
     "code": "2414",
     "companyName": "精技",
     "companyUrl": "https://www.unitech.com.tw/",
-    "attemptedAt": "2026-12-25T02:14:28+0000",
-    "attemptedAtEpoch": 1798164868.2112372,
+    "attemptedAt": "2027-01-01T17:39:06+0000",
+    "attemptedAtEpoch": 1798825146.4354823,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2415": {
     "code": "2415",
@@ -4867,13 +4867,13 @@
     "code": "2483",
     "companyName": "百容",
     "companyUrl": "http://www.ece.com.tw/",
-    "attemptedAt": "2026-12-24T10:43:50+0000",
-    "attemptedAtEpoch": 1798109030.3596442,
+    "attemptedAt": "2027-01-01T17:39:08+0000",
+    "attemptedAtEpoch": 1798825148.746156,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2484": {
     "code": "2484",
@@ -4935,25 +4935,25 @@
     "code": "2491",
     "companyName": "吉祥全",
     "companyUrl": "https://www.focl.com.tw/",
-    "attemptedAt": "2026-12-24T10:44:51+0000",
-    "attemptedAtEpoch": 1798109091.1055257,
+    "attemptedAt": "2027-01-01T17:39:10+0000",
+    "attemptedAtEpoch": 1798825150.3504128,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2492": {
     "code": "2492",
     "companyName": "華新科",
     "companyUrl": "https://www.passivecomponent.com/",
-    "attemptedAt": "2026-12-24T10:46:00+0000",
-    "attemptedAtEpoch": 1798109160.19931,
+    "attemptedAt": "2027-01-01T17:39:22+0000",
+    "attemptedAtEpoch": 1798825162.7698936,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2495": {
     "code": "2495",
@@ -4971,25 +4971,25 @@
     "code": "2496",
     "companyName": "卓越",
     "companyUrl": "https://www.chenliedu2496.com/tw/",
-    "attemptedAt": "2026-12-24T10:46:59+0000",
-    "attemptedAtEpoch": 1798109219.3973281,
+    "attemptedAt": "2027-01-01T17:39:24+0000",
+    "attemptedAtEpoch": 1798825164.3481507,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2497": {
     "code": "2497",
     "companyName": "怡利電",
     "companyUrl": "http://www.e-lead.com.tw/",
-    "attemptedAt": "2026-12-24T10:47:56+0000",
-    "attemptedAtEpoch": 1798109276.523867,
+    "attemptedAt": "2027-01-01T17:39:25+0000",
+    "attemptedAtEpoch": 1798825165.3516307,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2498": {
     "code": "2498",
@@ -5005,13 +5005,13 @@
     "code": "2501",
     "companyName": "國建",
     "companyUrl": "https://www.cathay-red.com.tw/",
-    "attemptedAt": "2026-12-24T10:48:46+0000",
-    "attemptedAtEpoch": 1798109326.551747,
+    "attemptedAt": "2027-01-01T17:39:27+0000",
+    "attemptedAtEpoch": 1798825167.1878662,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2505": {
     "code": "2505",
@@ -6115,85 +6115,85 @@
     "code": "2838",
     "companyName": "聯邦銀",
     "companyUrl": "https://www.ubot.com.tw/",
-    "attemptedAt": "2026-12-24T18:58:56+0000",
-    "attemptedAtEpoch": 1798138736.5559998,
+    "attemptedAt": "2027-01-01T17:39:27+0000",
+    "attemptedAtEpoch": 1798825167.8990066,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2845": {
     "code": "2845",
     "companyName": "遠東銀",
     "companyUrl": "http://www.feib.com.tw/",
-    "attemptedAt": "2026-12-24T18:59:02+0000",
-    "attemptedAtEpoch": 1798138742.4603407,
+    "attemptedAt": "2027-01-01T17:40:18+0000",
+    "attemptedAtEpoch": 1798825218.222445,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2849": {
     "code": "2849",
     "companyName": "安泰銀",
     "companyUrl": "https://www.entiebank.com.tw/",
-    "attemptedAt": "2026-12-24T18:59:15+0000",
-    "attemptedAtEpoch": 1798138755.5488822,
+    "attemptedAt": "2027-01-01T17:40:20+0000",
+    "attemptedAtEpoch": 1798825220.8592863,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2850": {
     "code": "2850",
     "companyName": "新產",
     "companyUrl": "https://www.skinsurance.com.tw/",
-    "attemptedAt": "2026-12-24T19:00:00+0000",
-    "attemptedAtEpoch": 1798138800.9429386,
+    "attemptedAt": "2027-01-01T17:40:23+0000",
+    "attemptedAtEpoch": 1798825223.4373834,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2851": {
     "code": "2851",
     "companyName": "中再保",
     "companyUrl": "https://www.centralre.com/",
-    "attemptedAt": "2026-12-24T19:00:05+0000",
-    "attemptedAtEpoch": 1798138805.496162,
+    "attemptedAt": "2027-01-01T17:40:27+0000",
+    "attemptedAtEpoch": 1798825227.486748,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2852": {
     "code": "2852",
     "companyName": "第一保",
     "companyUrl": "http://www.firstins.com.tw/",
-    "attemptedAt": "2026-12-24T19:01:12+0000",
-    "attemptedAtEpoch": 1798138872.205747,
+    "attemptedAt": "2027-01-01T17:41:47+0000",
+    "attemptedAtEpoch": 1798825307.837933,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2855": {
     "code": "2855",
     "companyName": "統一證",
     "companyUrl": "https://www.pscnet.com.tw/",
-    "attemptedAt": "2026-12-24T19:02:42+0000",
-    "attemptedAtEpoch": 1798138962.729314,
-    "candidateCount": 1,
+    "attemptedAt": "2027-01-01T17:41:49+0000",
+    "attemptedAtEpoch": 1798825309.8481593,
+    "candidateCount": 0,
     "foundUseful": false,
-    "error": "",
-    "errorType": "no_useful_candidate",
-    "fetchEngine": "urllib"
+    "error": "no likely official notice PDF found",
+    "errorType": "no_candidate",
+    "fetchEngine": "scrapling"
   },
   "2867": {
     "code": "2867",
@@ -6221,25 +6221,25 @@
     "code": "2881",
     "companyName": "富邦金",
     "companyUrl": "https://www.fubon.com/",
-    "attemptedAt": "2026-12-24T19:03:53+0000",
-    "attemptedAtEpoch": 1798139033.936291,
+    "attemptedAt": "2027-01-01T17:41:54+0000",
+    "attemptedAtEpoch": 1798825314.2853296,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2882": {
     "code": "2882",
     "companyName": "國泰金",
     "companyUrl": "https://www.cathayholdings.com/",
-    "attemptedAt": "2026-12-24T19:04:53+0000",
-    "attemptedAtEpoch": 1798139093.2617273,
+    "attemptedAt": "2027-01-01T17:41:56+0000",
+    "attemptedAtEpoch": 1798825316.8556437,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2883": {
     "code": "2883",
@@ -6257,73 +6257,73 @@
     "code": "2884",
     "companyName": "玉山金",
     "companyUrl": "https://www.esunfhc.com/",
-    "attemptedAt": "2026-12-24T19:05:59+0000",
-    "attemptedAtEpoch": 1798139159.0160396,
+    "attemptedAt": "2027-01-01T17:41:58+0000",
+    "attemptedAtEpoch": 1798825318.9623284,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2885": {
     "code": "2885",
     "companyName": "元大金",
     "companyUrl": "http://www.yuanta.com/",
-    "attemptedAt": "2026-12-24T19:06:55+0000",
-    "attemptedAtEpoch": 1798139215.6912565,
+    "attemptedAt": "2027-01-01T17:42:00+0000",
+    "attemptedAtEpoch": 1798825320.7548192,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2886": {
     "code": "2886",
     "companyName": "兆豐金",
     "companyUrl": "https://www.megaholdings.com.tw/",
-    "attemptedAt": "2026-12-24T19:07:00+0000",
-    "attemptedAtEpoch": 1798139220.2505474,
+    "attemptedAt": "2027-01-01T17:42:01+0000",
+    "attemptedAtEpoch": 1798825321.6869102,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2887": {
     "code": "2887",
     "companyName": "台新新光金",
     "companyUrl": "https://www.tsholdings.com.tw/",
-    "attemptedAt": "2026-12-24T19:08:52+0000",
-    "attemptedAtEpoch": 1798139332.6575942,
-    "candidateCount": 3,
+    "attemptedAt": "2027-01-01T17:42:05+0000",
+    "attemptedAtEpoch": 1798825325.0435162,
+    "candidateCount": 0,
     "foundUseful": false,
-    "error": "",
-    "errorType": "no_useful_candidate",
-    "fetchEngine": "urllib"
+    "error": "no likely official notice PDF found",
+    "errorType": "no_candidate",
+    "fetchEngine": "scrapling"
   },
   "2889": {
     "code": "2889",
     "companyName": "國票金",
     "companyUrl": "https://www.ibf.com.tw/",
-    "attemptedAt": "2026-12-24T19:09:38+0000",
-    "attemptedAtEpoch": 1798139378.2539697,
+    "attemptedAt": "2027-01-01T17:42:06+0000",
+    "attemptedAtEpoch": 1798825326.895382,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2890": {
     "code": "2890",
     "companyName": "永豐金",
     "companyUrl": "https://www.sinopac.com/index.html",
-    "attemptedAt": "2026-12-24T19:10:36+0000",
-    "attemptedAtEpoch": 1798139436.4149072,
+    "attemptedAt": "2027-01-01T17:43:25+0000",
+    "attemptedAtEpoch": 1798825405.8798122,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2891": {
     "code": "2891",
@@ -6339,133 +6339,133 @@
     "code": "2892",
     "companyName": "第一金",
     "companyUrl": "https://www.firstholding.com.tw/",
-    "attemptedAt": "2026-12-24T19:11:37+0000",
-    "attemptedAtEpoch": 1798139497.488636,
+    "attemptedAt": "2027-01-01T17:43:26+0000",
+    "attemptedAtEpoch": 1798825406.6641455,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2897": {
     "code": "2897",
     "companyName": "王道銀行",
     "companyUrl": "https://www.o-bank.com/",
-    "attemptedAt": "2026-12-24T19:12:43+0000",
-    "attemptedAtEpoch": 1798139563.4371965,
+    "attemptedAt": "2027-01-01T17:43:28+0000",
+    "attemptedAtEpoch": 1798825408.7452636,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2901": {
     "code": "2901",
     "companyName": "欣欣",
     "companyUrl": "https://www.shinshinltd.com.tw/",
-    "attemptedAt": "2026-12-24T19:13:07+0000",
-    "attemptedAtEpoch": 1798139587.132185,
+    "attemptedAt": "2027-01-01T17:43:29+0000",
+    "attemptedAtEpoch": 1798825409.9351435,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2903": {
     "code": "2903",
     "companyName": "遠百",
     "companyUrl": "https://www.feds.com.tw/",
-    "attemptedAt": "2026-12-24T19:13:13+0000",
-    "attemptedAtEpoch": 1798139593.4157047,
+    "attemptedAt": "2027-01-01T17:43:30+0000",
+    "attemptedAtEpoch": 1798825410.7662141,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2904": {
     "code": "2904",
     "companyName": "匯僑",
     "companyUrl": "http://www.pocs.com.tw/",
-    "attemptedAt": "2026-12-24T19:14:21+0000",
-    "attemptedAtEpoch": 1798139661.4832575,
+    "attemptedAt": "2027-01-01T17:43:32+0000",
+    "attemptedAtEpoch": 1798825412.814858,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2905": {
     "code": "2905",
     "companyName": "三商",
     "companyUrl": "http://www.mercuries.com.tw/",
-    "attemptedAt": "2026-12-24T19:15:36+0000",
-    "attemptedAtEpoch": 1798139736.0831764,
-    "candidateCount": 2,
+    "attemptedAt": "2027-01-01T17:43:34+0000",
+    "attemptedAtEpoch": 1798825414.0766025,
+    "candidateCount": 0,
     "foundUseful": false,
-    "error": "",
-    "errorType": "no_useful_candidate",
-    "fetchEngine": "urllib"
+    "error": "no likely official notice PDF found",
+    "errorType": "no_candidate",
+    "fetchEngine": "scrapling"
   },
   "2906": {
     "code": "2906",
     "companyName": "高林",
     "companyUrl": "https://www.collins.com.tw/",
-    "attemptedAt": "2026-12-24T19:16:39+0000",
-    "attemptedAtEpoch": 1798139799.048458,
-    "candidateCount": 1,
+    "attemptedAt": "2027-01-01T17:43:35+0000",
+    "attemptedAtEpoch": 1798825415.363276,
+    "candidateCount": 0,
     "foundUseful": false,
-    "error": "",
-    "errorType": "no_useful_candidate",
-    "fetchEngine": "urllib"
+    "error": "no likely official notice PDF found",
+    "errorType": "no_candidate",
+    "fetchEngine": "scrapling"
   },
   "2908": {
     "code": "2908",
     "companyName": "特力",
     "companyUrl": "https://www.testritegroup.com/",
-    "attemptedAt": "2026-12-24T19:16:46+0000",
-    "attemptedAtEpoch": 1798139806.2496538,
+    "attemptedAt": "2027-01-01T17:43:36+0000",
+    "attemptedAtEpoch": 1798825416.4911368,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2910": {
     "code": "2910",
     "companyName": "統領",
     "companyUrl": "https://www.tonlin.com.tw/",
-    "attemptedAt": "2026-12-24T19:17:55+0000",
-    "attemptedAtEpoch": 1798139875.7609222,
+    "attemptedAt": "2027-01-01T17:43:38+0000",
+    "attemptedAtEpoch": 1798825418.651644,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2911": {
     "code": "2911",
     "companyName": "麗嬰房",
     "companyUrl": "http://www.enphants.com/c/index.php",
-    "attemptedAt": "2026-12-24T19:18:01+0000",
-    "attemptedAtEpoch": 1798139881.5676358,
+    "attemptedAt": "2027-01-01T17:43:46+0000",
+    "attemptedAtEpoch": 1798825426.3232586,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2912": {
     "code": "2912",
     "companyName": "統一超",
     "companyUrl": "http://www.7-11.com.tw/",
-    "attemptedAt": "2026-12-24T19:18:08+0000",
-    "attemptedAtEpoch": 1798139888.4950058,
+    "attemptedAt": "2027-01-01T17:43:48+0000",
+    "attemptedAtEpoch": 1798825428.1363568,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2913": {
     "code": "2913",
@@ -6483,61 +6483,61 @@
     "code": "2915",
     "companyName": "潤泰全",
     "companyUrl": "https://w8.ruentex.com.tw/",
-    "attemptedAt": "2026-12-24T19:19:53+0000",
-    "attemptedAtEpoch": 1798139993.1144853,
-    "candidateCount": 4,
+    "attemptedAt": "2027-01-01T17:43:49+0000",
+    "attemptedAtEpoch": 1798825429.8036573,
+    "candidateCount": 0,
     "foundUseful": false,
-    "error": "",
-    "errorType": "no_useful_candidate",
-    "fetchEngine": "urllib"
+    "error": "no likely official notice PDF found",
+    "errorType": "no_candidate",
+    "fetchEngine": "scrapling"
   },
   "2916": {
     "code": "2916",
     "companyName": "滿心",
     "companyUrl": "https://www.munsin.com.tw/",
-    "attemptedAt": "2026-12-24T19:20:18+0000",
-    "attemptedAtEpoch": 1798140018.7157602,
+    "attemptedAt": "2027-01-01T17:46:29+0000",
+    "attemptedAtEpoch": 1798825589.572834,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2923": {
     "code": "2923",
     "companyName": "鼎固-KY",
     "companyUrl": "https://www.sinohorizon.tw/",
-    "attemptedAt": "2026-12-24T19:20:50+0000",
-    "attemptedAtEpoch": 1798140050.11427,
+    "attemptedAt": "2027-01-01T17:46:31+0000",
+    "attemptedAtEpoch": 1798825591.0011902,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2924": {
     "code": "2924",
     "companyName": "宏太-KY",
     "companyUrl": "http://www.ggalactica.com/",
-    "attemptedAt": "2026-12-24T19:21:39+0000",
-    "attemptedAtEpoch": 1798140099.859852,
+    "attemptedAt": "2027-01-01T17:46:32+0000",
+    "attemptedAtEpoch": 1798825592.9470341,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2926": {
     "code": "2926",
     "companyName": "誠品生活",
     "companyUrl": "http://www.eslitespectrum.com.tw/",
-    "attemptedAt": "2026-12-24T19:23:09+0000",
-    "attemptedAtEpoch": 1798140189.4899278,
-    "candidateCount": 3,
+    "attemptedAt": "2027-01-01T17:46:34+0000",
+    "attemptedAtEpoch": 1798825594.1845305,
+    "candidateCount": 0,
     "foundUseful": false,
-    "error": "",
-    "errorType": "no_useful_candidate",
-    "fetchEngine": "urllib"
+    "error": "no likely official notice PDF found",
+    "errorType": "no_candidate",
+    "fetchEngine": "scrapling"
   },
   "2929": {
     "code": "2929",
@@ -6555,133 +6555,133 @@
     "code": "2937",
     "companyName": "集雅社",
     "companyUrl": "https://www.gseven.com.tw/",
-    "attemptedAt": "2026-12-24T19:23:34+0000",
-    "attemptedAtEpoch": 1798140214.3389482,
+    "attemptedAt": "2027-01-01T17:46:35+0000",
+    "attemptedAtEpoch": 1798825595.9367542,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2939": {
     "code": "2939",
     "companyName": "永邑-KY",
     "companyUrl": "https://www.vitafoss.com/",
-    "attemptedAt": "2026-12-24T19:23:42+0000",
-    "attemptedAtEpoch": 1798140222.4109113,
+    "attemptedAt": "2027-01-01T17:46:37+0000",
+    "attemptedAtEpoch": 1798825597.1834185,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2941": {
     "code": "2941",
     "companyName": "米斯特",
     "companyUrl": "https://www.life8.com.tw/",
-    "attemptedAt": "2026-12-24T19:24:14+0000",
-    "attemptedAtEpoch": 1798140254.494192,
+    "attemptedAt": "2027-01-01T17:46:39+0000",
+    "attemptedAtEpoch": 1798825599.032545,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2945": {
     "code": "2945",
     "companyName": "三商家購",
     "companyUrl": "https://www.simplemartretail.com/",
-    "attemptedAt": "2026-12-24T19:24:57+0000",
-    "attemptedAtEpoch": 1798140297.4086058,
+    "attemptedAt": "2027-01-01T17:46:40+0000",
+    "attemptedAtEpoch": 1798825600.210772,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2947": {
     "code": "2947",
     "companyName": "振宇五金",
     "companyUrl": "https://www.ald.com.tw/",
-    "attemptedAt": "2026-12-24T19:26:00+0000",
-    "attemptedAtEpoch": 1798140360.0947242,
+    "attemptedAt": "2027-01-01T17:46:43+0000",
+    "attemptedAtEpoch": 1798825603.5105615,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2948": {
     "code": "2948",
     "companyName": "寶陞",
     "companyUrl": "https://www.bausen.com/",
-    "attemptedAt": "2026-12-24T19:26:07+0000",
-    "attemptedAtEpoch": 1798140367.735516,
+    "attemptedAt": "2027-01-01T17:46:44+0000",
+    "attemptedAtEpoch": 1798825604.6757,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "2949": {
     "code": "2949",
     "companyName": "欣新網",
     "companyUrl": "https://www.hhgalaxy.com.tw/",
-    "attemptedAt": "2026-12-24T19:26:26+0000",
-    "attemptedAtEpoch": 1798140386.499588,
+    "attemptedAt": "2027-01-01T17:46:48+0000",
+    "attemptedAtEpoch": 1798825608.8700876,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "3002": {
     "code": "3002",
     "companyName": "歐格",
     "companyUrl": "http://www.ahoku.com.tw/",
-    "attemptedAt": "2026-12-24T19:27:04+0000",
-    "attemptedAtEpoch": 1798140424.951822,
+    "attemptedAt": "2027-01-01T17:46:49+0000",
+    "attemptedAtEpoch": 1798825609.706783,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "3003": {
     "code": "3003",
     "companyName": "健和興",
     "companyUrl": "http://www.ksterminals.com.tw/",
-    "attemptedAt": "2026-12-24T19:27:13+0000",
-    "attemptedAtEpoch": 1798140433.3855758,
+    "attemptedAt": "2027-01-01T17:46:53+0000",
+    "attemptedAtEpoch": 1798825613.7583501,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "3004": {
     "code": "3004",
     "companyName": "豐達科",
     "companyUrl": "http://www.nafco.com.tw/",
-    "attemptedAt": "2026-12-24T19:28:51+0000",
-    "attemptedAtEpoch": 1798140531.9487069,
+    "attemptedAt": "2027-01-01T17:46:58+0000",
+    "attemptedAtEpoch": 1798825618.7966986,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "3005": {
     "code": "3005",
     "companyName": "神基",
     "companyUrl": "https://www.getacgroup.com/",
-    "attemptedAt": "2026-12-24T19:29:07+0000",
-    "attemptedAtEpoch": 1798140547.140001,
+    "attemptedAt": "2027-01-01T17:47:41+0000",
+    "attemptedAtEpoch": 1798825661.8436737,
     "candidateCount": 0,
     "foundUseful": false,
     "error": "no likely official notice PDF found",
     "errorType": "no_candidate",
-    "fetchEngine": "urllib"
+    "fetchEngine": "scrapling"
   },
   "3006": {
     "code": "3006",
