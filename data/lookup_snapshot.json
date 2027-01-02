@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:57:01+0000",
+  "generatedAt": "2027-01-02T07:09:34+0000",
   "rocYear": 116,
   "year": 2027,
   "sourceStats": {
@@ -9500,7 +9500,7 @@
       "noticeFilename": "2026_1733_20260522F01.pdf",
       "noticeUploadedAt": "無",
       "noticeEvotePickupPeriodText": "",
-      "noticeCacheStatus": "miss",
+      "noticeCacheStatus": "reparsed-refreshed",
       "noticeSourceLabel": "公開資訊觀測站通知書",
       "noticeSourceType": "mops",
       "mopsAttempted": true,
@@ -9510,7 +9510,7 @@
       "sources": [
         {
           "label": "開會通知書",
-          "url": "https://doc.twse.com.tw/pdf/2026_1733_20260522F01_20260515_133520.pdf"
+          "url": "https://doc.twse.com.tw/pdf/2026_1733_20260522F01_20270102_150830.pdf"
         }
       ]
     },
